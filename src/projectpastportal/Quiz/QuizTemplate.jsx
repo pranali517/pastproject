@@ -11,7 +11,7 @@ export default function QuizTemplate({ title, questions }) {
   const [submitted, setSubmitted] = useState(false);
   const [errorMsg, setErrorMsg] = useState("");
   const [score, setScore] = useState(null);
-  const [time, setTime] = useState(50); // 10 minutes
+  const [time, setTime] = useState(600); // 10 minutes
 
 
   const currentQuestion = questions[currentIndex];
